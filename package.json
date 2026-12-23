@@ -9,7 +9,7 @@
     "export": "slidev export --output dist/agents-for-pm-nova.pdf"
   },
   "devDependencies": {
-    "@slidev/cli": "51.8.2",
+    "@slidev/cli": "53.5.2",
     "@slidev/theme-default": "^0.25.0",
     "playwright-chromium": "^1.56.1"
   }
